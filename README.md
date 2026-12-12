@@ -11,24 +11,30 @@
 *An example of the experience we're designing, not a transcript from a live product.*  
 *以下是設計中的互動示例，並非產品實測對話。*
 
-> **Yesterday, you:** “Let's leave the ending open. I want readers to decide whether she came home.”
->
-> **Today, after switching models, you:** “Can we pick up where we left off?”
->
-> **ITHERLA:** “We left her key on the table. You wanted the ending open, so here's a thought: what if the key is still warm?”
+<img align="left" src="docs/quote-rule.svg" width="4" height="104" alt="">
 
-> **昨天的你：**「結局先別寫死。她到底有沒有回家，我想留給讀者自己猜。」
->
-> **今天，換了模型的你：**「我們昨天寫到哪了？」
->
-> **伊瑟拉：**「寫到桌上那把鑰匙。你想留點懸念，我想到一個細節：如果那把鑰匙摸起來還是溫的呢？」
+**Yesterday, you:** “Let's leave the ending open. I want readers to decide whether she came home.”
+
+**Today, after switching models, you:** “Can we pick up where we left off?”
+
+**ITHERLA:** “We left her key on the table. You wanted the ending open, so here's a thought: what if the key is still warm?”
+
+<img align="left" src="docs/quote-rule.svg" width="4" height="104" alt="">
+
+**昨天的你：**「結局先別寫死。她到底有沒有回家，我想留給讀者自己猜。」
+
+**今天，換了模型的你：**「我們昨天寫到哪了？」
+
+**伊瑟拉：**「寫到桌上那把鑰匙。你想留點懸念，我想到一個細節：如果那把鑰匙摸起來還是溫的呢？」
 
 The detail worth remembering is **why you left the ending open**. If you change your mind tomorrow, your companion should be able to change course with you. That's the kind of continuity we're building into ITHERLA.
 
 我們希望伊瑟拉記得的，除了那把鑰匙，還有**你為什麼想留下懸念**。如果明天你想給故事一個明確的結局，它也該能跟你一起換個方向。
 
-> Automation should bring people back into their lives, not pull them away.  
-> 自動化的目的是讓人回到生活中，而不是脫離生活。
+<img align="left" src="docs/quote-rule.svg" width="4" height="48" alt="">
+
+Automation should bring people back into their lives, not pull them away.<br>
+自動化的目的是讓人回到生活中，而不是脫離生活。
 
 ## Current Maturity｜目前開發狀態
 
@@ -58,9 +64,11 @@ Each note pairs an everyday scenario with published research or industry guidanc
 5. [Fewer approval prompts, more control｜少一點確認，多一點掌控](docs/05-interruptible-work.md)
 6. [Did it actually happen?｜它真的做完了嗎？](docs/06-verifiable-actions.md)
 
-> References to third-party research and publications are provided for informational and analytical purposes only. They do not imply endorsement, affiliation, or certification.
->
-> 本系列引用第三方研究與公開出版物，僅供資訊參考及技術分析，不代表相關作者或機構對 ITHERLA 的背書或認證，也不表示雙方有合作關係。
+<img align="left" src="docs/quote-rule.svg" width="4" height="64" alt="">
+
+References to third-party research and publications are provided for informational and analytical purposes only. They do not imply endorsement, affiliation, or certification.
+
+本系列引用第三方研究與公開出版物，僅供資訊參考及技術分析，不代表相關作者或機構對 ITHERLA 的背書或認證，也不表示雙方有合作關係。
 
 ## Product Direction｜產品方向
 
@@ -95,6 +103,8 @@ If you're learning, a hint might be more useful than a finished answer. If you'r
 
 **什麼時候該把空間留給你？**  
 學習時，你可能只需要一個提示，想自己解出答案。一起玩遊戲時，遇到最喜歡的橋段，你可能想親手操作。遊戲控制目前未開放，未來測試須通過能力驗證、取得使用者授權，並符合遊戲與平台規則。
+
+<img align="left" src="docs/quote-rule.svg" width="4" height="48" alt="">
 
 <p align="center">
   <strong>Intelligence is about choosing well, not reacting fast.</strong><br>
