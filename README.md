@@ -1,52 +1,91 @@
-# ITHERLA Development Evidence｜開發證據
+# ITHERLA 伊瑟拉
 
-Public development-evidence ledger for ITHERLA, a local-first AI companion for everyday life under active development.
+**A local-first AI companion for everyday life · In development**  
+**本地優先的生活數位夥伴 · 開發中**
 
-This repository publishes high-level product and technical concepts, milestone summaries, and cryptographic identifiers. It does not contain source code, private datasets, credentials, executable packages, proprietary algorithms, or complete architecture details.
+[Progress](docs/PRODUCT_PROGRESS.en.md) · [開發進度](docs/PRODUCT_PROGRESS.zh-TW.md)　/　[Technical concepts](docs/TECHNICAL_CONCEPTS.en.md) · [技術概念](docs/TECHNICAL_CONCEPTS.zh-TW.md)　/　[Partnerships & sponsorship · 合作與贊助](mailto:itherla.project@gmail.com)
 
-這裡是 ITHERLA 伊瑟拉的公開開發證據庫。ITHERLA 是一款開發中的、本地優先的生活數位夥伴。
+## What if you could switch models without starting over?
+**換了模型，還能跟昨天的夥伴接著聊嗎？**
 
-本庫公開產品與技術概念、里程碑摘要及雜湊識別碼，不包含原始碼、私人資料集、憑證、可執行安裝包、專有演算法或完整架構細節。
+*An example of the experience we're designing, not a transcript from a live product.*  
+*以下是設計中的互動示例，並非產品實測對話。*
 
-## Product Concept and Progress｜產品概念與開發進度
+> **Yesterday, you:** “Let's leave the ending open. I want readers to decide whether she came home.”
+>
+> **Today, after switching models, you:** “Can we pick up where we left off?”
+>
+> **ITHERLA:** “We left her key on the table. You wanted the ending open, so here's a thought: what if the key is still warm?”
 
-- [English | Product Concept and Development Progress](docs/PRODUCT_PROGRESS.en.md)
-- [English | Public Technical Concepts](docs/TECHNICAL_CONCEPTS.en.md)
+> **昨天的你：**「結局先別寫死。她到底有沒有回家，我想留給讀者自己猜。」
+>
+> **今天，換了模型的你：**「我們昨天寫到哪了？」
+>
+> **伊瑟拉：**「寫到桌上那把鑰匙。你想留點懸念，我想到一個細節：如果那把鑰匙摸起來還是溫的呢？」
 
-The progress pages track product direction, maturity, and dated milestones. The companion concept pages explain design choices without disclosing implementation details.
+The detail worth remembering is **why you left the ending open**. If you change your mind tomorrow, your companion should be able to change course with you. That's the kind of continuity we're building into ITHERLA.
 
-- [繁體中文｜產品概念與開發進度](docs/PRODUCT_PROGRESS.zh-TW.md)
-- [繁體中文｜公開技術概念](docs/TECHNICAL_CONCEPTS.zh-TW.md)
+我們希望伊瑟拉記得的，除了那把鑰匙，還有**你為什麼想留下懸念**。如果明天你想給故事一個明確的結局，它也該能跟你一起換個方向。
 
-進度頁記錄產品方向、開發成熟度與各里程碑日期；技術概念頁解釋設計取捨，不公開實作細節。
-
-- [Bidirectional Feedback and Continuous Improvement｜雙向回饋與持續改進](docs/BIDIRECTIONAL_FEEDBACK.md)
-
-## Product Direction｜產品方向
-
-ITHERLA is designed so you can keep talking and working with the same Agent in the same chat, even when you switch between local, cloud, and hybrid model configurations. You can still open, review, and continue the chats you already use; switching models does not change existing data access. Actions remain subject to the usual authorization checks. The Agent's identity and governed memory do not belong to any one model. Everyday conversation, learning, creative work, and play are possible use cases. Games remain a planned validation scenario; any game interaction depends on user authorization, applicable game and platform rules, and verified capabilities.
-
-ITHERLA 的設計目標是讓你即使更換本地、雲端或混合模式的模型引擎，也能在原本的聊天室和同一位 Agent 延續對話與協作。原本可用的聊天室仍可開啟、回看和續聊；切換不改變既有的資料存取範圍，操作授權仍依原有規則核對。Agent 的身分與受治理記憶不綁定於單一模型。日常對話、學習、創作和遊戲都是可能的使用場景。遊戲仍照原計畫驗收，任何實際遊戲互動都取決於使用者授權、適用的遊戲與平台規則，以及已驗證的能力。
+> Automation should bring people back into their lives, not pull them away.  
+> 自動化的目的是讓人回到生活中，而不是脫離生活。
 
 ## Current Maturity｜目前開發狀態
 
-ITHERLA has a local Windows desktop UI prototype and an in-development cognitive core. The desktop prototype supports keeping messages and local previews beside the chat or in another window. Local inference has been tested through the desktop backend with isolated data; automatic chat replies, game control, and public release are not enabled.
+**Windows desktop prototype · Not yet available for download**  
+**Windows 桌面原型 · 尚未開放下載**
 
-ITHERLA 目前有本機 Windows 桌面介面原型和開發中的認知核心。桌面原型可邊聊天、邊在側邊或獨立視窗查看訊息和本機預覽。桌面後端已使用隔離資料驗證本地推理；一般聊天室尚未啟用自動回覆，遊戲控制與公開發行也尚未開放。
+| Milestone · 里程碑 | What we've tested · 實際進度 |
+| --- | --- |
+| Desktop · 桌面介面 | View messages and local previews beside the chat or in a separate window.<br>可在聊天室旁或獨立視窗查看訊息與本機預覽。 |
+| Local inference · 本地推理 | The desktop backend generated and delivered replies in isolated tests.<br>已使用隔離資料，驗證桌面後端能執行本地推理並交付回覆正文。 |
+| Memory · 記憶整合 | End-to-end recall is still being connected. Automatic replies in everyday chat are not enabled.<br>端到端記憶召回仍在串接，一般聊天室尚未啟用自動回覆。 |
 
-Latest checkpoint (2026-12-12): Tested local inference and visible-reply delivery through the desktop backend with isolated data. End-to-end memory recall is still in development. [Checkpoint hashes](evidence/2026-12-12_330c65b94845.md).
+[2026-12-12 · Development checkpoint and hashes｜開發節點與雜湊](evidence/2026-12-12_330c65b94845.md)
 
-最新節點（2026-12-12）：使用隔離資料驗證桌面後端的本地推理與正文交付；端到端記憶召回仍在接線中。[節點雜湊](evidence/2026-12-12_330c65b94845.md)。
+## Product Direction｜產品方向
 
-## Evidence Method｜開發證據如何留存
+**1. What stays when you switch models?**  
+We're designing the Agent's identity and memory to live outside any one model. You should be able to continue in the same chat across local, cloud and hybrid setups without changing which conversations you can access.
 
-Checkpoint records publish Git commit and tree identifiers. Where separately archived, Git bundles, tracked-source snapshots, validation output, and SHA-256 manifests remain private and are not uploaded to this ledger.
+**換模型時，什麼會留下來？**  
+我們把 Agent 的身分和記憶放在模型之外。設計目標是讓你在本地、雲端與混合模式間切換時，仍能和同一位 Agent 在原聊天室繼續協作，原有聊天室的存取範圍也不因此改變。
 
-These records support development continuity and later comparison. They do not independently prove authorship, originality, legal compliance, product safety, commercial readiness, or an immutable trusted timestamp.
+**2. How can a companion remember without getting stuck in the past?**  
+A past preference can help explain a choice. It should also be open to correction when the situation changes.
 
-節點紀錄公開 Git 提交與檔案樹識別碼。另行封存的 Git 備份、原始碼快照、驗證輸出與 SHA-256 清單均為私人資料，不上傳到本證據庫。
+**怎麼記得過去，又不被過去綁住？**  
+過去的偏好能幫助 Agent 理解你當時的選擇。情境變了，它也要能根據現在的線索重新判斷。
 
-這些紀錄便於延續開發與日後比對，不能單獨證明作者身分、原創性、法規遵循、產品安全、商用就緒程度，也不等於不可篡改的可信時間戳。
+**3. Can we get better at working together?**  
+A useful way of working can become a reusable skill. Your feedback and real outcomes should help the Agent recognize when that approach fits and when to try something else.
+
+**一起做過的事，能讓下次合作更順手嗎？**  
+好用的方法可以整理成技能。你的回饋和實際結果，能幫助 Agent 辨認什麼時候適合沿用，什麼時候該換個做法。
+
+[How feedback shapes learning｜雙向回饋與持續改進](docs/BIDIRECTIONAL_FEEDBACK.md)
+
+**4. Does knowing you better mean more permission to act?**  
+No. Understanding that you want feedback on a draft doesn't grant permission to publish it. Work within a valid authorization can continue without asking you to approve every step.
+
+**越了解你，就能替你做更多決定嗎？**  
+不會。知道你想聽聽對初稿的意見，不等於可以替你投稿。在有效授權範圍內、必要條件仍成立時，也不必做一步就問一次。
+
+**5. When should an Agent step back?**  
+If you're learning, a hint might be more useful than a finished answer. If you're playing together, you might want the controls back for your favorite part. Game control is not enabled. Future testing depends on verified capabilities, your permission, and the rules of each game and platform.
+
+**什麼時候該把空間留給你？**  
+學習時，你可能只需要一個提示，想自己解出答案。一起玩遊戲時，遇到最喜歡的橋段，你可能想親手操作。遊戲控制目前未開放，未來測試須通過能力驗證、取得使用者授權，並符合遊戲與平台規則。
+
+> Intelligence is about choosing well, not reacting fast.  
+> 智慧不是反應力，是選擇力。
+
+## Product Concept and Progress｜產品概念與開發進度
+
+| Explore · 延伸閱讀 | English | 繁體中文 |
+| --- | --- | --- |
+| Product vision and milestones · 產品願景與里程碑 | [Progress](docs/PRODUCT_PROGRESS.en.md) | [開發進度](docs/PRODUCT_PROGRESS.zh-TW.md) |
+| Memory, skills and permissions · 記憶、技能與權限 | [Technical concepts](docs/TECHNICAL_CONCEPTS.en.md) | [技術概念](docs/TECHNICAL_CONCEPTS.zh-TW.md) |
 
 ## Partnerships and Sponsorship｜合作與贊助聯繫
 
@@ -57,6 +96,16 @@ Please include a brief overview in your first email and leave out confidential i
 開發贊助、策略合作、研究交流或早期產品合作洽詢，請聯絡 [itherla.project@gmail.com](mailto:itherla.project@gmail.com)。
 
 初次來信簡單說明來意即可，請勿附上機密資料。如需交換機密資料，可先約定傳送方式與保密條件。
+
+## Evidence Method｜開發證據如何留存
+
+Checkpoint records publish Git commit and tree identifiers. Where separately archived, Git bundles, tracked-source snapshots, validation output, and SHA-256 manifests remain private and are not uploaded to this ledger.
+
+These records support development continuity and later comparison. They do not independently prove authorship, originality, legal compliance, product safety, commercial readiness, or an immutable trusted timestamp.
+
+節點紀錄公開 Git 提交與檔案樹識別碼。另行封存的 Git 備份、原始碼快照、驗證輸出與 SHA-256 清單均為私人資料，不上傳到本證據庫。
+
+這些紀錄便於延續開發與日後比對，不能單獨證明作者身分、原創性、法規遵循、產品安全、商用就緒程度，也不等於不可篡改的可信時間戳。
 
 ## Repository Boundaries｜公開範圍與使用限制
 
