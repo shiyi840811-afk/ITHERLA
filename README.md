@@ -39,9 +39,9 @@ The detail worth remembering is **why you left the ending open**. If you change 
 | --- | --- |
 | Desktop · 桌面介面 | View messages and local previews beside the chat or in a separate window.<br>可在聊天室旁或獨立視窗查看訊息與本機預覽。 |
 | Local inference · 本地推理 | The desktop backend generated and delivered replies in isolated tests.<br>已使用隔離資料，驗證桌面後端能執行本地推理並交付回覆正文。 |
-| Memory · 記憶整合 | End-to-end recall is still being connected. Automatic replies in everyday chat are not enabled.<br>端到端記憶召回仍在串接，一般聊天室尚未啟用自動回覆。 |
+| Memory · 記憶整合 | In isolated tests, the desktop retrieved a memory for a direct request but skipped it when the same words were quoted. Automatic replies remain off in regular chat.<br>隔離測試中，桌面端能在直接請求時找回對應記憶，轉述同一句話時則略過。一般聊天室尚未啟用自動回覆。 |
 
-[2026-12-12 · Development checkpoint and hashes｜開發節點與雜湊](evidence/2026-12-12_330c65b94845.md)
+[2026-12-13 · Development checkpoint and hashes｜開發節點與雜湊](evidence/2026-12-13_1b45599cc4c2.md)
 
 ## Six design questions｜六個設計問題
 

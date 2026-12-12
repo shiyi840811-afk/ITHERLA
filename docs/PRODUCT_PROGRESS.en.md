@@ -1,8 +1,8 @@
 # ITHERLA Product Concept and Development Progress
 
-Updated: 2026-12-12
+Updated: 2026-12-13
 Current phase: cognitive-core integration
-Latest privately retained source commit recorded in this ledger: [`330c65b94845f14e6b7bf1fb87f2d12f07412393`](../evidence/2026-12-12_330c65b94845.md)
+Latest privately retained source commit recorded in this ledger: [`1b45599cc4c2c42b56b39d0623a659486aaa3f64`](../evidence/2026-12-13_1b45599cc4c2.md)
 
 [Traditional Chinese version](PRODUCT_PROGRESS.zh-TW.md)
 
@@ -159,7 +159,7 @@ carry learned capabilities into the next stage of life and work.
 | Cognitive-core baseline | Isolated validation complete | Domain-neutral context, fact, memory, affect, reasoning, and governance contracts exist; this does not mean the product Runtime is complete |
 | Core integration path | In progress | Governed memory review now defers when the system is busy or its activity state is uncertain, as verified in isolation. Product integration is still in progress |
 | Multimodal perception and context separation | Isolated data foundation complete | Source, event, context-revision, and action-feedback records support judgments based on the best available evidence. New evidence can change those judgments. If the next step is still covered by valid authorization and its prerequisites are met, the system checks this in the background and continues without asking again. Live perception is not yet integrated into the product. |
-| Memory and skill lifecycle | Planned / not implemented | Consolidation, recall, skill extraction, fair capacity, backup, and portability |
+| Memory and skill lifecycle | Partial prototype | Tested scoped recall with isolated data. The full lifecycle and portability remain under development. |
 | Rights and provenance governance | Planned / not implemented | Separate treatment for reading, abstraction, private experiments, adaptation, commercial use, and redistribution |
 | Real models and managed runtime | Blocked by prerequisites | Local, cloud, hybrid, and managed-runtime compatibility and degradation will be qualified |
 | Desktop interface | Local Windows prototype | Open message excerpts or local previews alongside chat, and detach or dock tabs. Live Agent integration, voice, and game control are not connected |
@@ -225,6 +225,7 @@ from guesswork; verifiable earlier milestones remain represented by Git and evid
 - **2026-12-07**: Verified in isolated testing that permission to preview an item cannot be reused to permanently delete it. Live desktop execution has not been validated.
 
 - **2026-12-12**: Tested local inference through the desktop backend with isolated data. The backend can retain the visible reply and keep uncertain context cues separate from observed task state. Automatic replies in the regular chat and end-to-end memory recall have not been enabled or validated. [Evidence checkpoint](../evidence/2026-12-12_330c65b94845.md).
+- **2026-12-13**: Fixed a case where an earlier request affected memory selection on the next turn. In an isolated desktop test with a local model, direct requests in English and Chinese retrieved the same test memory. Quoting someone else's request did not. We tested selection and context capacity, not whether the model could use that memory in its reply. [Evidence checkpoint](../evidence/2026-12-13_1b45599cc4c2.md).
 
 ## Maturity Notice
 
