@@ -11,13 +11,13 @@
 *An example of the experience we're designing, not a transcript from a live product.*  
 *以下是設計中的互動示例，並非產品實測對話。*
 
-<img align="left" src="docs/quote-rule.svg" width="4" height="104" alt="">
+<img align="left" src="docs/quote-rule.svg" width="4" height="128" alt="">
 
 **Yesterday, you:** “Let's leave the ending open. I want readers to decide whether she came home.”
 
 **Today, after switching models, you:** “Can we pick up where we left off?”
 
-**ITHERLA:** “We left her key on the table. You wanted the ending open, so here's a thought: what if the key is still warm?”
+**ITHERLA:** “We left her key on the table. You wanted the ending open, so here's a thought: what if the key is still warm?”<br clear="left">
 
 <img align="left" src="docs/quote-rule.svg" width="4" height="104" alt="">
 
@@ -106,10 +106,8 @@ If you're learning, a hint might be more useful than a finished answer. If you'r
 
 <img align="left" src="docs/quote-rule.svg" width="4" height="48" alt="">
 
-<p align="center">
-  <strong>Intelligence is about choosing well, not reacting fast.</strong><br>
-  <strong>智慧不是反應力，是選擇力。</strong>
-</p>
+**Intelligence is about choosing well, not reacting fast.**<br>
+**智慧不是反應力，是選擇力。**
 
 ## Product Concept and Progress｜產品概念與開發進度
 
