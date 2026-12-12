@@ -96,8 +96,10 @@ If you're learning, a hint might be more useful than a finished answer. If you'r
 **什麼時候該把空間留給你？**  
 學習時，你可能只需要一個提示，想自己解出答案。一起玩遊戲時，遇到最喜歡的橋段，你可能想親手操作。遊戲控制目前未開放，未來測試須通過能力驗證、取得使用者授權，並符合遊戲與平台規則。
 
-> Intelligence is about choosing well, not reacting fast.  
-> 智慧不是反應力，是選擇力。
+<p align="center">
+  <strong>Intelligence is about choosing well, not reacting fast.</strong><br>
+  <strong>智慧不是反應力，是選擇力。</strong>
+</p>
 
 ## Product Concept and Progress｜產品概念與開發進度
 
