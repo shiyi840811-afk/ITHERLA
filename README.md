@@ -43,6 +43,21 @@ The detail worth remembering is **why you left the ending open**. If you change 
 
 [2026-12-12 · Development checkpoint and hashes｜開發節點與雜湊](evidence/2026-12-12_330c65b94845.md)
 
+## Six design questions｜六個設計問題
+
+*Technical notes · 2026-12-12 · 雙語技術專題*
+
+Each note pairs an everyday scenario with published research or industry guidance, then separates what we've tested from what we still want to learn. The scenarios are illustrations, not product demos.
+
+從日常情境出發，對照公開研究或業界指引，說明設計取捨、已測範圍與待驗問題。文中情境為示例，並非產品實測展示。
+
+1. [When should a memory stay quiet?｜什麼時候，記得也不必提起？](docs/01-relevant-memory.md)
+2. [When an AI starts agreeing with itself｜當 AI 開始附和過去的自己](docs/02-independent-judgment.md)
+3. [Can you change your mind without starting over?｜改變心意，需要從頭來過嗎？](docs/03-changing-preferences.md)
+4. [Learning a skill is not permission to use it｜學會一件事，不等於獲准去做](docs/04-capability-and-permission.md)
+5. [Fewer approval prompts, more control｜少一點確認，多一點掌控](docs/05-interruptible-work.md)
+6. [Did it actually happen?｜它真的做完了嗎？](docs/06-verifiable-actions.md)
+
 ## Product Direction｜產品方向
 
 **1. What stays when you switch models?**  
