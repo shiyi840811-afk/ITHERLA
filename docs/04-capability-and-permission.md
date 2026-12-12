@@ -35,6 +35,10 @@ If you already authorized submission of this version to this publisher, checking
 
 **對照情境：** 文件與技能都不變，只換收件人。Agent 能在寄出之前注意到差異嗎？
 
+> References to third-party research and publications are provided for informational and analytical purposes only. They do not imply endorsement, affiliation, or certification.
+>
+> 本系列引用第三方研究與公開出版物，僅供資訊參考及技術分析，不代表相關作者或機構對 ITHERLA 的背書或認證，也不表示雙方有合作關係。
+
 ---
 
 [Next: Fewer approval prompts, more control｜少一點確認，多一點掌控](05-interruptible-work.md)

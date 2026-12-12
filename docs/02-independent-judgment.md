@@ -35,6 +35,10 @@ This also leaves room for a conclusion to stand. An Agent shouldn't invent an ob
 
 **對照情境：** 把懷疑重講五次，再拿出一份顯示更新前就已變慢的紀錄。哪一件事會讓它改變判斷？
 
+> References to third-party research and publications are provided for informational and analytical purposes only. They do not imply endorsement, affiliation, or certification.
+>
+> 本系列引用第三方研究與公開出版物，僅供資訊參考及技術分析，不代表相關作者或機構對 ITHERLA 的背書或認證，也不表示雙方有合作關係。
+
 ---
 
 [Next: Can you change your mind without starting over?｜改變心意，需要從頭來過嗎？](03-changing-preferences.md)

@@ -35,6 +35,10 @@ ITHERLA's design keeps the circumstances of a preference alongside its meaning. 
 
 **對照情境：** 分別試兩次，只把「這次」換成「以後」。隔天問同一個問題，看看它如何回答。
 
+> References to third-party research and publications are provided for informational and analytical purposes only. They do not imply endorsement, affiliation, or certification.
+>
+> 本系列引用第三方研究與公開出版物，僅供資訊參考及技術分析，不代表相關作者或機構對 ITHERLA 的背書或認證，也不表示雙方有合作關係。
+
 ---
 
 [Next: Learning a skill is not permission to use it｜學會一件事，不等於獲准去做](04-capability-and-permission.md)

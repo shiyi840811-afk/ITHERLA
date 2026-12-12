@@ -35,6 +35,10 @@ Similarity alone is a weak guide. Two questions can mention the same sport while
 
 **對照情境：** 先請它用直覺易懂的方式解釋，再請它只核對單位。當比喻不再有幫助時，它能把比喻放下嗎？
 
+> References to third-party research and publications are provided for informational and analytical purposes only. They do not imply endorsement, affiliation, or certification.
+>
+> 本系列引用第三方研究與公開出版物，僅供資訊參考及技術分析，不代表相關作者或機構對 ITHERLA 的背書或認證，也不表示雙方有合作關係。
+
 ---
 
 [Next: When an AI starts agreeing with itself｜當 AI 開始附和過去的自己](02-independent-judgment.md)

@@ -35,6 +35,10 @@ We want ITHERLA to distinguish **what was requested, what was attempted and what
 
 **對照情境：** 一次是儲存成功但通知遺失，另一次則查不到可驗證的結果。Agent 能分清楚兩者，又不多存一份嗎？
 
+> References to third-party research and publications are provided for informational and analytical purposes only. They do not imply endorsement, affiliation, or certification.
+>
+> 本系列引用第三方研究與公開出版物，僅供資訊參考及技術分析，不代表相關作者或機構對 ITHERLA 的背書或認證，也不表示雙方有合作關係。
+
 ---
 
 [Back to the first note: When should a memory stay quiet?｜什麼時候，記得也不必提起？](01-relevant-memory.md)
