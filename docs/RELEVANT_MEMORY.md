@@ -1,4 +1,4 @@
-[ITHERLA](../README.md) · [Seven design questions｜七個設計問題](../README.md#seven-design-questions七個設計問題) · 01 / 07 · 2026-12-12
+[ITHERLA](../README.md) · [Design Questions｜設計問題](../README.md#design-questions設計問題) · 2026-12-12
 
 # When should a memory stay quiet?
 ## 什麼時候，記得也不必提起？
@@ -41,6 +41,6 @@ Similarity alone is a weak guide. Two questions can mention the same sport while
 
 ---
 
-[Next: When an AI starts agreeing with itself｜當 AI 開始附和過去的自己](02-independent-judgment.md)
+[Next: When an AI starts agreeing with itself｜當 AI 開始附和過去的自己](INDEPENDENT_JUDGMENT.md)
 
 [Technical concepts](TECHNICAL_CONCEPTS.en.md) · [技術概念](TECHNICAL_CONCEPTS.zh-TW.md) · [Progress](PRODUCT_PROGRESS.en.md) · [開發進度](PRODUCT_PROGRESS.zh-TW.md)

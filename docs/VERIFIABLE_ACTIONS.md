@@ -1,4 +1,4 @@
-[ITHERLA](../README.md) · [Seven design questions｜七個設計問題](../README.md#seven-design-questions七個設計問題) · 06 / 07 · 2026-12-12
+[ITHERLA](../README.md) · [Design Questions｜設計問題](../README.md#design-questions設計問題) · 2026-12-12
 
 # Did it actually happen?
 ## 它真的做完了嗎？

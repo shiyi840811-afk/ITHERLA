@@ -56,7 +56,7 @@ Automation should bring people back into their lives, not pull them away.<br>
 - **Development · 開發狀態**　[Product vision and milestones](docs/PRODUCT_PROGRESS.en.md) · [產品願景與開發進度](docs/PRODUCT_PROGRESS.zh-TW.md)
 - **Evidence · 開發證據**　[All checkpoints and hashes｜歷次開發節點與雜湊](evidence/)
 
-### Seven design questions｜七個設計問題
+### Design Questions｜設計問題
 
 *Technical notes · Updated 2026-12-13 · 雙語技術專題*
 
@@ -64,12 +64,12 @@ These notes use everyday scenarios to explain design choices, what we've tested 
 
 從日常情境出發，對照公開研究或業界指引，說明設計取捨、已測範圍與待驗問題。文中情境為示例，並非產品實測展示。
 
-1. [When should a memory stay quiet?｜什麼時候，記得也不必提起？](docs/01-relevant-memory.md)
-2. [When an AI starts agreeing with itself｜當 AI 開始附和過去的自己](docs/02-independent-judgment.md)
-3. [Can you change your mind without starting over?｜改變心意，需要從頭來過嗎？](docs/03-changing-preferences.md)
-4. [Learning a skill is not permission to use it｜學會一件事，不等於獲准去做](docs/04-capability-and-permission.md)
-5. [Fewer approval prompts, more control｜少一點確認，多一點掌控](docs/05-interruptible-work.md)
-6. [Did it actually happen?｜它真的做完了嗎？](docs/06-verifiable-actions.md)
+1. [When should a memory stay quiet?｜什麼時候，記得也不必提起？](docs/RELEVANT_MEMORY.md)
+2. [When an AI starts agreeing with itself｜當 AI 開始附和過去的自己](docs/INDEPENDENT_JUDGMENT.md)
+3. [Can you change your mind without starting over?｜改變心意，需要從頭來過嗎？](docs/CHANGING_PREFERENCES.md)
+4. [Learning a skill is not permission to use it｜學會一件事，不等於獲准去做](docs/CAPABILITY_AND_PERMISSION.md)
+5. [Fewer approval prompts, more control｜少一點確認，多一點掌控](docs/INTERRUPTIBLE_WORK.md)
+6. [Did it actually happen?｜它真的做完了嗎？](docs/VERIFIABLE_ACTIONS.md)
 7. [Your Data, Your Choice.｜你的資料，由你決定。](docs/YOUR_DATA_YOUR_CHOICE.md)
 
 <img align="left" src="docs/quote-rule.svg" width="4" height="64" alt="">

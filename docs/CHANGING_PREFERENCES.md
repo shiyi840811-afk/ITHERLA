@@ -1,4 +1,4 @@
-[ITHERLA](../README.md) · [Seven design questions｜七個設計問題](../README.md#seven-design-questions七個設計問題) · 03 / 07 · 2026-12-12
+[ITHERLA](../README.md) · [Design Questions｜設計問題](../README.md#design-questions設計問題) · 2026-12-12
 
 # Can you change your mind without starting over?
 ## 改變心意，需要從頭來過嗎？
@@ -41,6 +41,6 @@ ITHERLA's design keeps the circumstances of a preference alongside its meaning. 
 
 ---
 
-[Next: Learning a skill is not permission to use it｜學會一件事，不等於獲准去做](04-capability-and-permission.md)
+[Next: Learning a skill is not permission to use it｜學會一件事，不等於獲准去做](CAPABILITY_AND_PERMISSION.md)
 
 [Technical concepts](TECHNICAL_CONCEPTS.en.md) · [技術概念](TECHNICAL_CONCEPTS.zh-TW.md) · [Progress](PRODUCT_PROGRESS.en.md) · [開發進度](PRODUCT_PROGRESS.zh-TW.md)

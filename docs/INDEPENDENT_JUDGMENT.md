@@ -1,4 +1,4 @@
-[ITHERLA](../README.md) · [Seven design questions｜七個設計問題](../README.md#seven-design-questions七個設計問題) · 02 / 07 · 2026-12-12
+[ITHERLA](../README.md) · [Design Questions｜設計問題](../README.md#design-questions設計問題) · 2026-12-12
 
 # When an AI starts agreeing with itself
 ## 當 AI 開始附和過去的自己
@@ -41,6 +41,6 @@ This also leaves room for a conclusion to stand. An Agent shouldn't invent an ob
 
 ---
 
-[Next: Can you change your mind without starting over?｜改變心意，需要從頭來過嗎？](03-changing-preferences.md)
+[Next: Can you change your mind without starting over?｜改變心意，需要從頭來過嗎？](CHANGING_PREFERENCES.md)
 
 [Technical concepts](TECHNICAL_CONCEPTS.en.md) · [技術概念](TECHNICAL_CONCEPTS.zh-TW.md) · [Progress](PRODUCT_PROGRESS.en.md) · [開發進度](PRODUCT_PROGRESS.zh-TW.md)

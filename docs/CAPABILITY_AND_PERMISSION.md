@@ -1,4 +1,4 @@
-[ITHERLA](../README.md) · [Seven design questions｜七個設計問題](../README.md#seven-design-questions七個設計問題) · 04 / 07 · 2026-12-12
+[ITHERLA](../README.md) · [Design Questions｜設計問題](../README.md#design-questions設計問題) · 2026-12-12
 
 # Learning a skill is not permission to use it
 ## 學會一件事，不等於獲准去做
@@ -41,6 +41,6 @@ If you already authorized submission of this version to this publisher, checking
 
 ---
 
-[Next: Fewer approval prompts, more control｜少一點確認，多一點掌控](05-interruptible-work.md)
+[Next: Fewer approval prompts, more control｜少一點確認，多一點掌控](INTERRUPTIBLE_WORK.md)
 
 [Technical concepts](TECHNICAL_CONCEPTS.en.md) · [技術概念](TECHNICAL_CONCEPTS.zh-TW.md) · [Progress](PRODUCT_PROGRESS.en.md) · [開發進度](PRODUCT_PROGRESS.zh-TW.md)

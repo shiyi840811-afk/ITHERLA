@@ -1,4 +1,4 @@
-[ITHERLA](../README.md) · [Seven design questions｜七個設計問題](../README.md#seven-design-questions七個設計問題) · 07 / 07 · 2026-12-13
+[ITHERLA](../README.md) · [Design Questions｜設計問題](../README.md#design-questions設計問題) · 2026-12-13
 
 # Your Data, Your Choice.｜你的資料，由你決定。
 
@@ -65,6 +65,6 @@ We keep Agent identity and memory separate from the model doing the reasoning. O
 
 ---
 
-[Back to the first note: When should a memory stay quiet?｜什麼時候，記得也不必提起？](01-relevant-memory.md)
+[Back to the first note: When should a memory stay quiet?｜什麼時候，記得也不必提起？](RELEVANT_MEMORY.md)
 
 [Back to ITHERLA｜回到首頁](../README.md) · [Progress](PRODUCT_PROGRESS.en.md) · [開發進度](PRODUCT_PROGRESS.zh-TW.md)

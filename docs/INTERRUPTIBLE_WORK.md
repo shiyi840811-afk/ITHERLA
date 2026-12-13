@@ -1,4 +1,4 @@
-[ITHERLA](../README.md) · [Seven design questions｜七個設計問題](../README.md#seven-design-questions七個設計問題) · 05 / 07 · 2026-12-12
+[ITHERLA](../README.md) · [Design Questions｜設計問題](../README.md#design-questions設計問題) · 2026-12-12
 
 # Fewer approval prompts, more control
 ## 少一點確認，多一點掌控
@@ -41,6 +41,6 @@ Our design goal is to make the plan visible before consequential work begins. Ro
 
 ---
 
-[Next: Did it actually happen?｜它真的做完了嗎？](06-verifiable-actions.md)
+[Next: Did it actually happen?｜它真的做完了嗎？](VERIFIABLE_ACTIONS.md)
 
 [Technical concepts](TECHNICAL_CONCEPTS.en.md) · [技術概念](TECHNICAL_CONCEPTS.zh-TW.md) · [Progress](PRODUCT_PROGRESS.en.md) · [開發進度](PRODUCT_PROGRESS.zh-TW.md)

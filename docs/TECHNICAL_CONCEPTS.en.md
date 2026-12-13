@@ -4,7 +4,7 @@ Updated: 2026-12-12 · [繁體中文](TECHNICAL_CONCEPTS.zh-TW.md) · [Product a
 
 This page describes design directions without publishing source code, internal contracts, algorithms, or restricted data. See the progress page for current maturity.
 
-See [Seven design questions](../README.md#seven-design-questions七個設計問題) for everyday examples, research references and the limits of our tests.
+See [Design Questions](../README.md#design-questions設計問題) for everyday examples, research references and the limits of our tests.
 
 ITHERLA aims to be a local-first AI companion that carries conversation and collaboration forward within the boundaries you set. Changing the model should not mean starting over with a different Agent. Remembering past collaboration does not grant permission to act on your behalf.
 
