@@ -80,34 +80,44 @@ References to third-party research and publications are provided for information
 
 ## Product Direction｜產品方向
 
-**1. What stays when you switch models?**  
+**1. What stays when you switch models?**
+
 We're designing the Agent's identity and memory to live outside any one model. You should be able to continue in the same chat across local, cloud and hybrid setups without changing which conversations you can access.
 
-**換模型時，什麼會留下來？**  
+**換模型時，什麼會留下來？**
+
 我們把 Agent 的身分和記憶放在模型之外。設計目標是讓你在本地、雲端與混合模式間切換時，仍能和同一位 Agent 在原聊天室繼續協作，原有聊天室的存取範圍也不因此改變。
 
-**2. How can a companion remember without getting stuck in the past?**  
+**2. How can a companion remember without getting stuck in the past?**
+
 A past preference can help explain a choice. It should also be open to correction when the situation changes.
 
-**怎麼記得過去，又不被過去綁住？**  
+**怎麼記得過去，又不被過去綁住？**
+
 過去的偏好能幫助 Agent 理解你當時的選擇。情境變了，它也要能根據現在的線索重新判斷。
 
-**3. Can we get better at working together?**  
+**3. Can we get better at working together?**
+
 A useful way of working can become a reusable skill. Your feedback and real outcomes should help the Agent recognize when that approach fits and when to try something else.
 
-**一起做過的事，能讓下次合作更順手嗎？**  
+**一起做過的事，能讓下次合作更順手嗎？**
+
 好用的方法可以整理成技能。你的回饋和實際結果，能幫助 Agent 辨認什麼時候適合沿用，什麼時候該換個做法。
 
-**4. Does knowing you better mean more permission to act?**  
+**4. Does knowing you better mean more permission to act?**
+
 No. Understanding that you want feedback on a draft doesn't grant permission to publish it. Work within a valid authorization can continue without asking you to approve every step.
 
-**越了解你，就能替你做更多決定嗎？**  
+**越了解你，就能替你做更多決定嗎？**
+
 不會。知道你想聽聽對初稿的意見，不等於可以替你投稿。在有效授權範圍內、必要條件仍成立時，也不必做一步就問一次。
 
-**5. When should an Agent step back?**  
+**5. When should an Agent step back?**
+
 If you're learning, a hint might be more useful than a finished answer. If you're playing together, you might want the controls back for your favorite part. Game control is not enabled. Future testing depends on verified capabilities, your permission, and the rules of each game and platform.
 
-**什麼時候該把空間留給你？**  
+**什麼時候該把空間留給你？**
+
 學習時，你可能只需要一個提示，想自己解出答案。一起玩遊戲時，遇到最喜歡的橋段，你可能想親手操作。遊戲控制目前未開放，未來測試須通過能力驗證、取得使用者授權，並符合遊戲與平台規則。
 
 <img align="left" src="docs/quote-rule.svg" width="4" height="48" alt="">
