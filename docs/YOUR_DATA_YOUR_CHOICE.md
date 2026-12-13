@@ -1,3 +1,5 @@
+[ITHERLA](../README.md) · [Seven design questions｜七個設計問題](../README.md#seven-design-questions七個設計問題) · 07 / 07 · 2026-12-13
+
 # Your Data, Your Choice.｜你的資料，由你決定。
 
 **We want you to stay because you love the experience, not because your memories are locked inside it.**
@@ -60,5 +62,9 @@ We plan to open-source the transfer format and reference tools after validation,
 We keep Agent identity and memory separate from the model doing the reasoning. Our goal is for you to reopen the same chat and ask, “Where did we leave the key?” A different model may suggest a different ending. The decision to leave it open is still yours.
 
 我們把 Agent 的身分與記憶和負責推理的模型分開。希望換了模型，你仍能在原本的聊天室接著問：「上次那把鑰匙，我們放在哪裡了？」新模型或許會提出不同的結局，但要不要留下那份懸念，還是由你決定。
+
+---
+
+[Back to the first note: When should a memory stay quiet?｜什麼時候，記得也不必提起？](01-relevant-memory.md)
 
 [Back to ITHERLA｜回到首頁](../README.md) · [Progress](PRODUCT_PROGRESS.en.md) · [開發進度](PRODUCT_PROGRESS.zh-TW.md)

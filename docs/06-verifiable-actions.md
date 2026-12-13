@@ -1,4 +1,4 @@
-[ITHERLA](../README.md) · [Six design questions｜六個設計問題](../README.md#six-design-questions六個設計問題) · 06 / 06 · 2026-12-12
+[ITHERLA](../README.md) · [Seven design questions｜七個設計問題](../README.md#seven-design-questions七個設計問題) · 06 / 07 · 2026-12-12
 
 # Did it actually happen?
 ## 它真的做完了嗎？
@@ -41,6 +41,6 @@ We want ITHERLA to distinguish **what was requested, what was attempted and what
 
 ---
 
-[Back to the first note: When should a memory stay quiet?｜什麼時候，記得也不必提起？](01-relevant-memory.md)
+[Next: Your Data, Your Choice.｜你的資料，由你決定。](YOUR_DATA_YOUR_CHOICE.md)
 
 [Technical concepts](TECHNICAL_CONCEPTS.en.md) · [技術概念](TECHNICAL_CONCEPTS.zh-TW.md) · [Progress](PRODUCT_PROGRESS.en.md) · [開發進度](PRODUCT_PROGRESS.zh-TW.md)

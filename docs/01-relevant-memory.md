@@ -1,4 +1,4 @@
-[ITHERLA](../README.md) · [Six design questions｜六個設計問題](../README.md#six-design-questions六個設計問題) · 01 / 06 · 2026-12-12
+[ITHERLA](../README.md) · [Seven design questions｜七個設計問題](../README.md#seven-design-questions七個設計問題) · 01 / 07 · 2026-12-12
 
 # When should a memory stay quiet?
 ## 什麼時候，記得也不必提起？

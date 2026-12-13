@@ -1,4 +1,4 @@
-[ITHERLA](../README.md) · [Six design questions｜六個設計問題](../README.md#six-design-questions六個設計問題) · 04 / 06 · 2026-12-12
+[ITHERLA](../README.md) · [Seven design questions｜七個設計問題](../README.md#seven-design-questions七個設計問題) · 04 / 07 · 2026-12-12
 
 # Learning a skill is not permission to use it
 ## 學會一件事，不等於獲准去做

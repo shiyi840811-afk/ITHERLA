@@ -1,4 +1,4 @@
-[ITHERLA](../README.md) · [Six design questions｜六個設計問題](../README.md#six-design-questions六個設計問題) · 03 / 06 · 2026-12-12
+[ITHERLA](../README.md) · [Seven design questions｜七個設計問題](../README.md#seven-design-questions七個設計問題) · 03 / 07 · 2026-12-12
 
 # Can you change your mind without starting over?
 ## 改變心意，需要從頭來過嗎？

@@ -1,4 +1,4 @@
-[ITHERLA](../README.md) · [Six design questions｜六個設計問題](../README.md#six-design-questions六個設計問題) · 05 / 06 · 2026-12-12
+[ITHERLA](../README.md) · [Seven design questions｜七個設計問題](../README.md#seven-design-questions七個設計問題) · 05 / 07 · 2026-12-12
 
 # Fewer approval prompts, more control
 ## 少一點確認，多一點掌控

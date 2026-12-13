@@ -49,11 +49,11 @@ Automation should bring people back into their lives, not pull them away.<br>
 
 [2026-12-13 · Development checkpoint and hashes｜開發節點與雜湊](evidence/2026-12-13_1b45599cc4c2.md)
 
-## Six design questions｜六個設計問題
+## Seven design questions｜七個設計問題
 
-*Technical notes · 2026-12-12 · 雙語技術專題*
+*Technical notes · Updated 2026-12-13 · 雙語技術專題*
 
-Each note pairs an everyday scenario with published research or industry guidance, then separates what we've tested from what we still want to learn. The scenarios are illustrations, not product demos.
+These notes use everyday scenarios to explain design choices, what we've tested and what remains open. The scenarios are illustrations, not product demos.
 
 從日常情境出發，對照公開研究或業界指引，說明設計取捨、已測範圍與待驗問題。文中情境為示例，並非產品實測展示。
 
@@ -63,6 +63,7 @@ Each note pairs an everyday scenario with published research or industry guidanc
 4. [Learning a skill is not permission to use it｜學會一件事，不等於獲准去做](docs/04-capability-and-permission.md)
 5. [Fewer approval prompts, more control｜少一點確認，多一點掌控](docs/05-interruptible-work.md)
 6. [Did it actually happen?｜它真的做完了嗎？](docs/06-verifiable-actions.md)
+7. [Your Data, Your Choice.｜你的資料，由你決定。](docs/YOUR_DATA_YOUR_CHOICE.md)
 
 <img align="left" src="docs/quote-rule.svg" width="4" height="64" alt="">
 
@@ -77,8 +78,6 @@ We're designing the Agent's identity and memory to live outside any one model. Y
 
 **換模型時，什麼會留下來？**  
 我們把 Agent 的身分和記憶放在模型之外。設計目標是讓你在本地、雲端與混合模式間切換時，仍能和同一位 Agent 在原聊天室繼續協作，原有聊天室的存取範圍也不因此改變。
-
-[Your Data, Your Choice.｜你的資料，由你決定。](docs/YOUR_DATA_YOUR_CHOICE.md)
 
 **2. How can a companion remember without getting stuck in the past?**  
 A past preference can help explain a choice. It should also be open to correction when the situation changes.
