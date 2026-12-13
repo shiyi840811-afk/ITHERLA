@@ -71,6 +71,7 @@ These notes use everyday scenarios to explain design choices, what we've tested 
 5. [Fewer approval prompts, more control｜少一點確認，多一點掌控](docs/INTERRUPTIBLE_WORK.md)
 6. [Did it actually happen?｜它真的做完了嗎？](docs/VERIFIABLE_ACTIONS.md)
 7. [Your Data, Your Choice.｜你的資料，由你決定。](docs/YOUR_DATA_YOUR_CHOICE.md)
+8. [Can an Agent remember without having to stay awake?｜Agent 能否不必永遠保持清醒，依然記得過去？](docs/SHUTDOWN_AND_RECOVERY.md)
 
 <img align="left" src="docs/quote-rule.svg" width="4" height="64" alt="">
 

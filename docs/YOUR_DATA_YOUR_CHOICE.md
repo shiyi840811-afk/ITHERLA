@@ -65,6 +65,6 @@ We keep Agent identity and memory separate from the model doing the reasoning. O
 
 ---
 
-[Back to the first note: When should a memory stay quiet?｜什麼時候，記得也不必提起？](RELEVANT_MEMORY.md)
+[Next: Can an Agent remember without having to stay awake?｜Agent 能否不必永遠保持清醒，依然記得過去？](SHUTDOWN_AND_RECOVERY.md)
 
 [Back to ITHERLA｜回到首頁](../README.md) · [Progress](PRODUCT_PROGRESS.en.md) · [開發進度](PRODUCT_PROGRESS.zh-TW.md)
