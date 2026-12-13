@@ -78,6 +78,8 @@ We're designing the Agent's identity and memory to live outside any one model. Y
 **換模型時，什麼會留下來？**  
 我們把 Agent 的身分和記憶放在模型之外。設計目標是讓你在本地、雲端與混合模式間切換時，仍能和同一位 Agent 在原聊天室繼續協作，原有聊天室的存取範圍也不因此改變。
 
+[Your Data, Your Choice.｜你的資料，由你決定。](docs/YOUR_DATA_YOUR_CHOICE.md)
+
 **2. How can a companion remember without getting stuck in the past?**  
 A past preference can help explain a choice. It should also be open to correction when the situation changes.
 
