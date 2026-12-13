@@ -3,7 +3,7 @@
 **A local-first AI companion for everyday life · In development**  
 **本地優先的生活數位夥伴 · 開發中**
 
-[Progress](docs/PRODUCT_PROGRESS.en.md) · [開發進度](docs/PRODUCT_PROGRESS.zh-TW.md)　/　[Technical concepts](docs/TECHNICAL_CONCEPTS.en.md) · [技術概念](docs/TECHNICAL_CONCEPTS.zh-TW.md)　/　[Partnerships & sponsorship · 合作與贊助](mailto:itherla.project@gmail.com)
+[Documentation · 文件索引](#documentation文件索引)　/　[Progress](docs/PRODUCT_PROGRESS.en.md) · [開發進度](docs/PRODUCT_PROGRESS.zh-TW.md)　/　[Partnerships & sponsorship · 合作與贊助](mailto:itherla.project@gmail.com)
 
 ## What if you could switch models without starting over?
 **換了模型，還能跟昨天的夥伴接著聊嗎？**
@@ -49,7 +49,14 @@ Automation should bring people back into their lives, not pull them away.<br>
 
 [2026-12-13 · Development checkpoint and hashes｜開發節點與雜湊](evidence/2026-12-13_1b45599cc4c2.md)
 
-## Seven design questions｜七個設計問題
+## Documentation｜文件索引
+
+- **Architecture · 系統架構**　[Technical concepts](docs/TECHNICAL_CONCEPTS.en.md) · [技術概念](docs/TECHNICAL_CONCEPTS.zh-TW.md)
+- **Learning · 學習方式**　[Bidirectional feedback and continuous improvement｜雙向回饋與持續改進](docs/BIDIRECTIONAL_FEEDBACK.md)
+- **Development · 開發狀態**　[Product vision and milestones](docs/PRODUCT_PROGRESS.en.md) · [產品願景與開發進度](docs/PRODUCT_PROGRESS.zh-TW.md)
+- **Evidence · 開發證據**　[All checkpoints and hashes｜歷次開發節點與雜湊](evidence/)
+
+### Seven design questions｜七個設計問題
 
 *Technical notes · Updated 2026-12-13 · 雙語技術專題*
 
@@ -91,8 +98,6 @@ A useful way of working can become a reusable skill. Your feedback and real outc
 **一起做過的事，能讓下次合作更順手嗎？**  
 好用的方法可以整理成技能。你的回饋和實際結果，能幫助 Agent 辨認什麼時候適合沿用，什麼時候該換個做法。
 
-[How feedback shapes learning｜雙向回饋與持續改進](docs/BIDIRECTIONAL_FEEDBACK.md)
-
 **4. Does knowing you better mean more permission to act?**  
 No. Understanding that you want feedback on a draft doesn't grant permission to publish it. Work within a valid authorization can continue without asking you to approve every step.
 
@@ -109,13 +114,6 @@ If you're learning, a hint might be more useful than a finished answer. If you'r
 
 **Intelligence is about choosing well, not reacting fast.**<br>
 **智慧不是反應力，是選擇力。**
-
-## Product Concept and Progress｜產品概念與開發進度
-
-| Explore · 延伸閱讀 | English | 繁體中文 |
-| --- | --- | --- |
-| Product vision and milestones · 產品願景與里程碑 | [Progress](docs/PRODUCT_PROGRESS.en.md) | [開發進度](docs/PRODUCT_PROGRESS.zh-TW.md) |
-| Memory, skills and permissions · 記憶、技能與權限 | [Technical concepts](docs/TECHNICAL_CONCEPTS.en.md) | [技術概念](docs/TECHNICAL_CONCEPTS.zh-TW.md) |
 
 ## Partnerships and Sponsorship｜合作與贊助聯繫
 
