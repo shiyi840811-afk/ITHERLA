@@ -44,6 +44,24 @@ In isolated tests, we restored sample data with an encrypted backup and its pass
 
 在隔離測試中，我們用加密備份和復原密語還原了測試資料，過程不需要原裝置或原手機。備份到另一顆硬碟，跟上傳到雲端空間，是兩個不同的決定。我們規劃讓你在備份前先看清楚：會存什麼、排除什麼，以及存到哪裡。
 
+<a id="hybrid-handshake"></a>
+
+### Protecting the approval channel｜保護手機確認操作時的連線
+
+Imagine using your phone to approve a sensitive data transfer from your computer. What if the two devices can't establish the level of protection you expect? Our design pauses that transfer rather than silently switching to a weaker connection. You can keep working on your draft.
+
+假設你正用手機確認一筆從電腦送出敏感資料的操作。如果兩台裝置無法建立符合要求的安全連線，怎麼辦？我們的設計是暫停這筆傳送，不在你不知情的情況下降低保護等級。你仍然可以繼續寫稿。
+
+**What we tested · 2026-12-13**<br>
+In an isolated Windows test, both endpoints agreed on a shared key using a combination of classical and post-quantum methods. When one endpoint supported only the classical method, the handshake failed as intended.
+
+**驗證進度 · 2026-12-13**<br>
+在 Windows 隔離測試中，連線雙方結合傳統與後量子兩種方法，成功建立共用金鑰。當其中一端只支援傳統方法時，系統如預期拒絕建立連線。
+
+This test covered key exchange only. Pairing and identity checks on real phones are still pending. The result does not establish post-quantum protection for approval signatures or stored backups.
+
+這次只驗證連線時的金鑰交換。手機實機配對與雙方身分核對仍待驗證，這項結果也不代表操作批准的數位簽章或儲存的備份檔已具備後量子保護。
+
 ## 5. Know what you can take with you｜離開時，知道能帶走什麼
 
 We plan to open-source the transfer format and reference tools after validation, so other developers can build compatible importers. What a destination can use will depend on what it supports.

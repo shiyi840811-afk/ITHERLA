@@ -46,6 +46,7 @@ Automation should bring people back into their lives, not pull them away.<br>
 | Desktop · 桌面介面 | View messages and local previews beside the chat or in a separate window.<br>可在聊天室旁或獨立視窗查看訊息與本機預覽。 |
 | Local inference · 本地推理 | The desktop backend generated and delivered replies in isolated tests.<br>已使用隔離資料，驗證桌面後端能執行本地推理並交付回覆正文。 |
 | Memory · 記憶整合 | In isolated tests, the desktop retrieved a memory for a direct request but skipped it when the same words were quoted. Automatic replies remain off in regular chat.<br>隔離測試中，桌面端能在直接請求時找回對應記憶，轉述同一句話時則略過。一般聊天室尚未啟用自動回覆。 |
+| [Post-quantum handshake · 後量子握手](docs/YOUR_DATA_YOUR_CHOICE.md#hybrid-handshake) | In an isolated test, two endpoints established a hybrid post-quantum connection and rejected a classical-only fallback. Testing on phones is still ahead.<br>隔離測試已驗證混合式後量子握手成功，也確認對端只支援傳統金鑰交換時，連線會中止。手機實測尚待進行。 |
 
 [2026-12-13 · Development checkpoint and hashes｜開發節點與雜湊](evidence/2026-12-13_1b45599cc4c2.md)
 
