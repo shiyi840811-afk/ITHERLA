@@ -1,8 +1,8 @@
 # ITHERLA Product Concept and Development Progress
 
-Updated: 2026-12-13
+Updated: 2026-12-15
 Current phase: cognitive-core integration
-Latest privately retained source commit recorded in this ledger: [`1b45599cc4c2c42b56b39d0623a659486aaa3f64`](../evidence/2026-12-13_1b45599cc4c2.md)
+Latest privately retained source commit recorded in this ledger: [`41d6dcad6d6b1036821056bc51c36cb40ae235d8`](../evidence/2026-12-15_41d6dcad6d6b.md)
 
 [Traditional Chinese version](PRODUCT_PROGRESS.zh-TW.md)
 
@@ -161,7 +161,7 @@ carry learned capabilities into the next stage of life and work.
 | Multimodal perception and context separation | Isolated data foundation complete | Source, event, context-revision, and action-feedback records support judgments based on the best available evidence. New evidence can change those judgments. If the next step is still covered by valid authorization and its prerequisites are met, the system checks this in the background and continues without asking again. Live perception is not yet integrated into the product. |
 | Memory and skill lifecycle | Partial prototype | Tested scoped recall with isolated data. The full lifecycle and portability remain under development. |
 | Rights and provenance governance | Planned / not implemented | Separate treatment for reading, abstraction, private experiments, adaptation, commercial use, and redistribution |
-| Real models and managed runtime | Blocked by prerequisites | Local, cloud, hybrid, and managed-runtime compatibility and degradation will be qualified |
+| Real models and managed runtime | Local tests in progress | Verified local generation and saved replies in isolated desktop chats. Cloud, hybrid and full runtime validation remain ahead. |
 | Desktop interface | Local Windows prototype | Open message excerpts or local previews alongside chat, and detach or dock tabs. Live Agent integration, voice, and game control are not connected |
 | Game adapters and control | Not enabled | Deterministic harnesses and simulated games come before legally supported real-game scenarios |
 | Public testing and commercial release | Not started | Installation, update, rollback, licensing, privacy, compatibility, security, and long-duration validation remain required |
@@ -178,7 +178,7 @@ For a concrete example, read [Bidirectional Feedback and Continuous Improvement]
 
 - Complete the formal memory-write and capability-entry integration path.
 - Implement machine-readable lifecycle contracts for memory, skills, source rights, and capacity.
-- Establish shared conformance tests before connecting real model engines.
+- Expand model compatibility testing. Check delivery of the complete request separately from how well the reply addresses each part.
 - Complete stoppable, recoverable, and diagnosable foundations before product UI, game control,
   or public testing begins.
 
@@ -226,6 +226,17 @@ from guesswork; verifiable earlier milestones remain represented by Git and evid
 
 - **2026-12-12**: Tested local inference through the desktop backend with isolated data. The backend can retain the visible reply and keep uncertain context cues separate from observed task state. Automatic replies in the regular chat and end-to-end memory recall have not been enabled or validated. [Evidence checkpoint](../evidence/2026-12-12_330c65b94845.md).
 - **2026-12-13**: Fixed a case where an earlier request affected memory selection on the next turn. In an isolated desktop test with a local model, direct requests in English and Chinese retrieved the same test memory. Quoting someone else's request did not. We tested selection and context capacity, not whether the model could use that memory in its reply. [Evidence checkpoint](../evidence/2026-12-13_1b45599cc4c2.md).
+
+<a id="from-remembering-to-responding"></a>
+### 2026-12-15 | From Remembering to Responding
+
+Last time, we checked whether ITHERLA could find a relevant memory. This time, a local model received that memory alongside the current request. We then read the saved reply back from desktop chat. We used isolated test data, not real private conversations.
+
+The system treats a memory as a reference, distinguishes the model’s prior knowledge from information supplied this turn, and adjusts the reply limit to the space left in the context window.
+
+We asked the model to explain a physics formula and give an example, then reversed the order of the two requests. Both reached the model intact in each run, and the saved replies matched the outputs. One reply illustrated the formula with a box. The other used a shopping cart but explained less of the formula. Receiving both requests does not guarantee answering both equally well. The prototype is not yet available for download.
+
+[Evidence checkpoint](../evidence/2026-12-15_41d6dcad6d6b.md)
 
 ## Maturity Notice
 
