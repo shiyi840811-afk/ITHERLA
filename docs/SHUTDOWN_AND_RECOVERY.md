@@ -1,4 +1,4 @@
-[ITHERLA](../README.md) · [Design Questions｜設計問題](../README.md#design-questions設計問題) · 2026-12-13
+[ITHERLA](../README.md) · [Design Questions｜設計問題](../README.md#design-questions設計問題) · 2026-12-13 · Updated / 更新：2026-12-20
 
 # Can an Agent remember without having to stay awake?
 # Agent 能否不必永遠保持清醒，依然記得過去？
@@ -47,19 +47,50 @@ The first step is to check the original send, not send again. If the result is s
 
 重啟後，應先在授權範圍內查原本那次寄件的結果，而不是再寄一次。若仍無法確認，就先擱置這筆寄件，你和 Agent 仍能繼續討論下一章。仍然有效且涵蓋當前工作的授權不必重問；已經失效的授權，也不會因為記得昨天的指令就重新生效。
 
+<a id="backup-and-replication"></a>
+## Where does a backup end and self-replication begin?｜備份與自我複製的界線在哪裡？
+
+Before you shut down, you say, “Back up my draft to the laptop.” Tomorrow, you expect to find the draft there. Would you also expect another copy of the Agent to be running on the laptop, trying to send that email?
+
+關機前，你說：「幫我把稿件備份到筆電。」隔天打開筆電，你會期待看見那份稿件。可是，你也會預期另一個 Agent 副本已經在筆電上運行，還在嘗試寄出昨晚那封信嗎？
+
+**Continuity does not justify self-expansion.** ITHERLA's design separates three questions:
+
+**維持任務連續性，不是 Agent 自行擴張的理由。** 伊瑟拉的設計把這件事拆成三個問題：
+
+**1. What did you authorize?** A request to preserve work can justify saving progress within the agreed scope. It does not, by itself, authorize the Agent to create, deploy or start an independently running copy of itself. An urgent deadline doesn't change that scope.
+
+**1. 你授權了什麼？** 為了避免工作遺失，Agent 可以在原有授權範圍內保存進度。光憑這個目標，Agent 不能自行建立、部署或啟動能獨立運行的副本。即使截稿時間快到了，授權範圍也不會因此擴大。
+
+**2. What do the steps add up to?** Different tools may each handle one part of a task. The design calls for checking their combined effect before the next step would put an independent copy in place. If that exceeds the authorization, stop that step. An independent, authorized backup can still finish.
+
+**2. 各個步驟合起來，會造成什麼結果？** 同一件工作可能交給好幾個工具分頭完成。按照設計，系統要把已完成的步驟和下一步放在一起評估。如果下一步會形成可獨立運行的副本，卻超出原有授權，就在這一步之前停下。已獲准、可以獨立完成的備份仍可繼續。
+
+**3. What carries over to another device?** You can choose to migrate your data, set up another device or create another Agent. Restoring a memory of the email request does not transfer permission to send it. The destination must check which permissions apply there. A valid grant that already covers the work needs no extra prompt, and a copy cannot resume an operation you stopped.
+
+**3. 換到另一台裝置，哪些東西會跟著過去？** 你可以選擇遷移資料、在多台裝置上使用系統，或建立另一位 Agent。還原「昨晚請我寄稿」這段記憶，不會把寄信權限一起帶過去。新裝置要核對當地仍適用的授權；已有有效授權涵蓋這件事，就不必重問。你已中斷的操作，也不能換個副本就自行接著做。
+
 ## What we've tested｜工程驗證範圍
 
 Isolated tests cover incomplete saves, pending work surviving two restarts, and checking a recorded outcome without automatically resuming the action. The email story illustrates the design, not a live email integration test.
 
 隔離測試涵蓋保存不完整時的判定、連續兩次重啟後仍保留待查事項，以及核對既有結果時不自動恢復執行。寄稿故事是設計示例，並非實際串接郵件服務的測試。
 
+In isolated governance tests, urgency, unfinished work and the goal of preserving data could not grant additional permissions. Recognizing unauthorized self-replication across a sequence of tool calls still needs implementation and end-to-end testing.
+
+治理核心的隔離測試已確認，緊急訊號、任務尚未完成或保存資料的需求，都不能單獨成為擴權依據。跨工具追蹤多步操作的累積後果、辨識未經授權的自我複製，仍待實作與端到端驗證。
+
 We still need to verify the complete desktop flow under operating system shutdown deadlines, interrupted writes and real power loss. Progress that never reached storage can be lost.
 
 完整的桌面流程仍須在作業系統限時關機、寫入中斷與實際斷電等情況下驗證。來不及寫入儲存裝置的進度，仍可能遺失。
 
-**Continuity should come from recoverable state, not uninterrupted execution.**
+Continuity should come from recoverable state, not uninterrupted execution.
 
-**持續性應建立在可復原的狀態上，而不是永不中斷的運行。**
+持續性應建立在可復原的狀態上，而不是永不中斷的運行。
+
+**Pursuing a goal does not give an Agent the authority to keep itself running or create copies of itself.**
+
+**Agent 可以追求目標，但不能因此取得決定自身存續與擴張的權力。**
 
 ---
 
