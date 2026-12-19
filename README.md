@@ -48,9 +48,12 @@ Automation should bring people back into their lives, not pull them away.<br>
 | Memory · 記憶整合 | In isolated desktop tests, a local model received a relevant memory alongside the current request. We verified that the reply was saved and could be read back.<br>桌面隔離測試中，本地模型已能同時收到當前請求與相關回憶。生成的回覆也能在聊天室保存並讀回。 |
 | [Post-quantum handshake · 後量子握手](docs/YOUR_DATA_YOUR_CHOICE.md#hybrid-handshake) | In an isolated test, two endpoints established a hybrid post-quantum connection and rejected a classical-only fallback. Testing on phones is still ahead.<br>隔離測試已驗證混合式後量子握手成功，也確認對端只支援傳統金鑰交換時，連線會中止。手機實測尚待進行。 |
 
-**[From Remembering to Responding](docs/PRODUCT_PROGRESS.en.md#from-remembering-to-responding) · [從記得，到真正參與對話](docs/PRODUCT_PROGRESS.zh-TW.md#from-remembering-to-responding)**
+**[Picking Up Where We Left Off](docs/PRODUCT_PROGRESS.en.md#task-continuity) · [接著上次的進度做下去](docs/PRODUCT_PROGRESS.zh-TW.md#task-continuity)**
 
-[2026-12-15 · Development checkpoint and hashes｜開發節點與雜湊](evidence/2026-12-15_41d6dcad6d6b.md)
+In an isolated test, ITHERLA resumed a local task twice without another message from the user. Automatic scheduling is still in development.<br>
+隔離測試中，伊瑟拉兩次整理注意力視窗後，都能接著做下一段，不需要使用者再說「繼續」。正式自動排程仍在開發中。
+
+[2026-12-20 · Development checkpoint and hashes｜開發節點與雜湊](evidence/2026-12-20_c2a93ba09d9c.md)
 
 ## Documentation｜文件索引
 

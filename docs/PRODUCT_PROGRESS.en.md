@@ -1,8 +1,8 @@
 # ITHERLA Product Concept and Development Progress
 
-Updated: 2026-12-15
+Updated: 2026-12-20
 Current phase: cognitive-core integration
-Latest privately retained source commit recorded in this ledger: [`41d6dcad6d6b1036821056bc51c36cb40ae235d8`](../evidence/2026-12-15_41d6dcad6d6b.md)
+Latest privately retained source commit recorded in this ledger: [`c2a93ba09d9cd1fe77b20b598e26d639ac5dd7c8`](../evidence/2026-12-20_c2a93ba09d9c.md)
 
 [Traditional Chinese version](PRODUCT_PROGRESS.zh-TW.md)
 
@@ -237,6 +237,19 @@ The system treats a memory as a reference, distinguishes the model’s prior kno
 We asked the model to explain a physics formula and give an example, then reversed the order of the two requests. Both reached the model intact in each run, and the saved replies matched the outputs. One reply illustrated the formula with a box. The other used a shopping cart but explained less of the formula. Receiving both requests does not guarantee answering both equally well. The prototype is not yet available for download.
 
 [Evidence checkpoint](../evidence/2026-12-15_41d6dcad6d6b.md)
+
+<a id="task-continuity"></a>
+### 2026-12-20 | Picking Up Where We Left Off
+
+Imagine asking an Agent to compare three sections of a document. If it needs to make room in its working context, should you have to type “continue” after each section?
+
+In an isolated desktop test, a controlled test harness guided the same local task through two rounds of context reorganization. The second and third steps each ran once, with no new user message. A memory still awaiting review stayed on the list while unrelated work continued.
+
+We also tested an interruption after a memory proposal was submitted. ITHERLA could locate the original proposal without submitting it again or claiming the write had succeeded. Urgency alone did not grant extra permissions.
+
+These tests cover local task handoffs. They do not demonstrate autonomous scheduling by a live model or automatic resumption of external actions.
+
+[Evidence checkpoint](../evidence/2026-12-20_c2a93ba09d9c.md)
 
 ## Maturity Notice
 
