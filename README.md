@@ -64,7 +64,7 @@ In an isolated test, ITHERLA resumed a local task twice without another message 
 
 ### Design Questions｜設計問題
 
-*Technical notes · Updated 2026-12-20 · 雙語技術專題*
+*Technical notes · Updated 2026-12-21 · 雙語技術專題*
 
 These notes use everyday scenarios to explain design choices, what we've tested and what remains open. The scenarios are illustrations, not product demos.
 
@@ -79,6 +79,7 @@ These notes use everyday scenarios to explain design choices, what we've tested 
 7. [Your Data, Your Choice.｜你的資料，由你決定。](docs/YOUR_DATA_YOUR_CHOICE.md)
 8. [Can an Agent remember without having to stay awake?｜Agent 能否不必永遠保持清醒，依然記得過去？](docs/SHUTDOWN_AND_RECOVERY.md) · [Backups and self-replication｜備份與自我複製](docs/SHUTDOWN_AND_RECOVERY.md#backup-and-replication)
 9. [One answer, more than one way to think｜同一個答案，不只一種思路](docs/COGNITIVE_DIVERSITY.md)
+10. [Can you switch models without changing the rules?｜換了模型，安全邊界也會跟著變嗎？](docs/MODEL_CHOICE_AND_SAFEGUARDS.md)
 
 <img align="left" src="docs/quote-rule.svg" width="4" height="64" alt="">
 
