@@ -1,6 +1,6 @@
 # ITHERLA Public Technical Concepts
 
-Updated: 2026-12-12 · [繁體中文](TECHNICAL_CONCEPTS.zh-TW.md) · [Product and progress](https://github.com/shiyi840811-afk/ITHERLA-Development-Evidence/blob/main/docs/PRODUCT_PROGRESS.en.md)
+Updated: 2026-12-12 · [繁體中文](TECHNICAL_CONCEPTS.zh-TW.md) · [Product and progress](PRODUCT_PROGRESS.en.md)
 
 This page describes design directions without publishing source code, internal contracts, algorithms, or restricted data. See the progress page for current maturity.
 

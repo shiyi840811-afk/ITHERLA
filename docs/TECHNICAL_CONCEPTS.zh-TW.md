@@ -1,6 +1,6 @@
 # ITHERLA 公開技術概念
 
-更新日期：2026-12-12 · [English](TECHNICAL_CONCEPTS.en.md) · [產品與進度](https://github.com/shiyi840811-afk/ITHERLA-Development-Evidence/blob/main/docs/PRODUCT_PROGRESS.zh-TW.md)
+更新日期：2026-12-12 · [English](TECHNICAL_CONCEPTS.en.md) · [產品與進度](PRODUCT_PROGRESS.zh-TW.md)
 
 本頁說明設計方向，不公開原始碼、內部契約、演算法或受限資料。各項成熟度以進度頁為準。
 
