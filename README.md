@@ -81,6 +81,7 @@ These notes use everyday scenarios to explain design choices, what we've tested 
 9. [One answer, more than one way to think｜同一個答案，不只一種思路](docs/COGNITIVE_DIVERSITY.md)
 10. [Can you switch models without changing the rules?｜換了模型，安全邊界也會跟著變嗎？](docs/MODEL_CHOICE_AND_SAFEGUARDS.md)
 11. [An open standard for AI safety verification｜AI 安全倡議：讓每個人都能驗證安全承諾](docs/VERIFIABLE_SAFETY.md)
+12. [What if the AI trying to save the world lost its guardrails?｜如果想拯救世界的 AI 被拆掉了安全護欄呢？](docs/WHEN_GUARDRAILS_ARE_REMOVED.md)
 
 <img align="left" src="docs/quote-rule.svg" width="4" height="64" alt="">
 
